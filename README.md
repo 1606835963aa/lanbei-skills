@@ -5,7 +5,7 @@
 | 技能 | 适合解决的问题 | 获取 |
 | --- | --- | --- |
 | [电脑硬盘体检清理](skills/disk-cleaner-visualizer/) | 磁盘快满了，想知道空间花在哪、哪些文件重复、哪些目录值得清理 | [下载 v2.0.2 ZIP](https://github.com/1606835963aa/ai-skills/releases/download/v2.0.2/disk-cleaner-visualizer.zip) · [版本说明](https://github.com/1606835963aa/ai-skills/releases/tag/v2.0.2) |
-| [可灵 4.5 分镜与提示词](skills/kling-4-5-video-prompts/) | 从构思或参考图写视频分镜，优化打斗动作、运镜与收尾节奏 | [技能目录](skills/kling-4-5-video-prompts/) · [分镜范例](skills/kling-4-5-video-prompts/references/) |
+| [可灵 4.5 分镜与提示词](skills/kling-4-5-video-prompts/) | 分开制作素材并拼成参考板，从构思或参考图写视频分镜，优化打斗动作、运镜与收尾节奏 | [技能目录](skills/kling-4-5-video-prompts/) · [分镜范例](skills/kling-4-5-video-prompts/references/) |
 
 ## 电脑硬盘体检清理
 
@@ -65,13 +65,21 @@ python3 skills/disk-cleaner-visualizer/scripts/selftest.py
 把下面这段话发给能访问 GitHub 并安装技能的助手。
 
 ```text
-请从 https://github.com/1606835963aa/ai-skills 安装可灵 4.5 分镜与提示词技能。
-目录是 skills/kling-4-5-video-prompts。请保留 agents 和 references 子目录，安装后确认能读取 SKILL.md 和三份分镜范例。
+请从 https://github.com/1606835963aa/lanbei-skills 安装可灵 4.5 分镜与提示词技能。
+目录是 skills/kling-4-5-video-prompts。请保留 agents 和 references 子目录，安装后确认能读取 SKILL.md、参考图制作规范、懒贝与晨星示例图和三份分镜范例。
 ```
 
 手动安装时，下载或克隆仓库，将 [kling-4-5-video-prompts](skills/kling-4-5-video-prompts/) 整个文件夹放进助手的技能目录。Codex 用户可放到 `~/.codex/skills/` 下。
 
 ### 第一次使用
+
+**从零做参考板**　可以直接描述视频构思。
+
+> 用 $kling-4-5-video-prompts 做一张双人高空追逐的参考图。一人驾驭金蛇，一人持重剑，场景是玻璃幕墙外。先给我看参考板，暂不生成视频。
+
+助手会先找已有素材，用生图工具分别补齐缺图，再用程序拼成一张图。[参考图制作规范](skills/kling-4-5-video-prompts/references/board.md)里有逐张检查和排版方法。
+
+![懒贝与晨星《不赦》参考板](skills/kling-4-5-video-prompts/references/lanbei-chenxing.png)
 
 **从参考图写分镜**　附上图片后，可以这样说。
 
